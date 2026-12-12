@@ -1,6 +1,6 @@
 {
   "name": "personal-sales-analyst",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Analyzes only the sales ledger, follow-up logs and OKR targets you provide, computing client development, visit and pipeline metrics, flagging stalled accounts, and producing weekly, monthly and OKR review reports with source-labeled findings.",
   "author": {
     "name": "华北金融业务部",
