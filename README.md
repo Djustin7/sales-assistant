@@ -24,7 +24,7 @@
 2. 粘贴本仓库地址：
 
    ```
-   https://github.com/<你的组织>/sales-expert-suite.git
+   https://github.com/Djustin7/sales-assistant.git
    ```
 
    私有仓库按提示用 HTTPS Token 或 SSH 授权；Gitee 内网地址同样可用。指定版本可在地址后加 `#v1.1.0`。
@@ -33,8 +33,8 @@
 **方式二：本地目录（离线用）**
 
 ```bash
-git clone https://github.com/<你的组织>/sales-expert-suite.git \
-  ~/.workbuddy/plugins/marketplaces/sales-expert-suite
+git clone https://github.com/Djustin7/sales-assistant.git \
+  ~/.workbuddy/plugins/marketplaces/sales-assistant
 ```
 
 再在「添加市场」里选择这个本地目录。

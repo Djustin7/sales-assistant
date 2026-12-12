@@ -1,17 +1,21 @@
-Copyright (c) 2026 华北金融业务部
+MIT License
 
-内部使用授权
+Copyright (c) 2026 Djustin7
 
-本仓库及其包含的专家定义文件供团队内部安装、使用与二次调整。
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-允许：
-- 团队内部成员克隆、安装、修改与自用；
-- 基于本套件衍生内部版本，但需在显著位置保留本声明。
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-限制：
-- 未经作者书面许可，不得对外公开发布、转售或作为商业产品分发；
-- 不得将本套件用于向客户承诺产品能力，专家产出的结论须经人工核实。
-
-免责：
-- 专家产出为辅助性内容，不构成对客户的技术承诺或商务承诺；
-- 使用者对最终对外表述负责。
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
