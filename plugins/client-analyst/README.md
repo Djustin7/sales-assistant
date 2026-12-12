@@ -36,7 +36,7 @@ Agent 型（单个 AI 专家）｜分类：07-SalesCommerce 销售商务
 ## 安装
 
 ```
-~/.workbuddy/plugins/marketplaces/sales-expert-suite/plugins/client-analyst/
+~/.workbuddy/plugins/marketplaces/sales-assistant/plugins/client-analyst/
 ```
 
 注册命令：

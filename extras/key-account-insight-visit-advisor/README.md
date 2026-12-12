@@ -28,7 +28,7 @@ Agent 型（单个 AI 专家）
 将专家包目录放到专家目录下：
 
 ```
-~/.workbuddy/plugins/marketplaces/sales-expert-suite/plugins/key-account-insight-visit-advisor/
+~/.workbuddy/plugins/marketplaces/sales-assistant/plugins/key-account-insight-visit-advisor/
 ```
 
 然后运行注册命令使其可见：

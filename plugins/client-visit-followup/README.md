@@ -50,7 +50,7 @@ Agent 型（单个 AI 专家）
 专家包已位于专家目录：
 
 ```
-~/.workbuddy/plugins/marketplaces/sales-expert-suite/plugins/client-visit-followup/
+~/.workbuddy/plugins/marketplaces/sales-assistant/plugins/client-visit-followup/
 ```
 
 已通过注册脚本写入 `marketplace.json`，在【专家中心 - 我的专家】中可直接使用。
@@ -58,5 +58,5 @@ Agent 型（单个 AI 专家）
 ## 打包分享
 
 ```bash
-python3 scripts/package_expert.py ~/.workbuddy/plugins/marketplaces/sales-expert-suite/plugins/client-visit-followup
+python3 scripts/package_expert.py ~/.workbuddy/plugins/marketplaces/sales-assistant/plugins/client-visit-followup
 ```

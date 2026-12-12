@@ -28,7 +28,7 @@ Agent 型（单个 AI 专家）
 将专家包目录放到专家目录下：
 
 ```
-~/.workbuddy/plugins/marketplaces/sales-expert-suite/plugins/prompt-engineer/
+~/.workbuddy/plugins/marketplaces/sales-assistant/plugins/prompt-engineer/
 ```
 
 然后运行注册命令使其可见：
