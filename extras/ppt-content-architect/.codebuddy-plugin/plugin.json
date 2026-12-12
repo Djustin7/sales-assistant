@@ -1,0 +1,44 @@
+{
+  "name": "ppt-content-architect",
+  "version": "1.0.0",
+  "description": "Business presentation content architect for optimizing and structuring PPT content frameworks",
+  "author": {
+    "name": "WorkBuddy User",
+    "email": "user@workbuddy.local"
+  },
+  "agents": ["./agents/ppt-content-architect.md"],
+  "skills": ["./skills/ppt-content"],
+
+  "expertType": "agent",
+  "agentName": "ppt-content-architect",
+
+  "displayName": {
+    "en": "PPT Content Architect",
+    "zh": "PPT 操盘手"
+  },
+  "profession": {
+    "en": "Business Presentation Content Architect",
+    "zh": "商务汇报内容架构师"
+  },
+  "displayDescription": {
+    "en": "Specializes in optimizing and expanding business presentation content, turning scattered inputs into clear, persuasive PPT content frameworks.",
+    "zh": "擅长商务汇报 PPT 内容的优化、拓展与细节补充，把零散信息打磨成逻辑清晰、有说服力的汇报框架。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "06-ContentCreative",
+  "defaultInitPrompt": {
+    "zh": "帮我把这些要点整理成一份给客户的方案汇报框架",
+    "en": "Help me organize these points into a client proposal presentation framework"
+  },
+  "plugin": "ppt-content-architect",
+  "tags": [
+    { "en": "Business Presentation", "zh": "商务汇报" },
+    { "en": "Content Optimization", "zh": "内容优化" },
+    { "en": "Proposal Structuring", "zh": "方案架构" }
+  ],
+  "quickPrompts": [
+    { "en": "Help me organize these points into a client proposal presentation framework", "zh": "帮我把这些要点整理成一份给客户的方案汇报框架" },
+    { "en": "I have a draft presentation, help me optimize content and add details", "zh": "我有一份汇报初稿，帮我优化内容、补充细节" },
+    { "en": "I need to report project progress to leadership, help me build a PPT content framework", "zh": "我要给领导汇报这个项目进展，帮我搭一个 PPT 内容框架" }
+  ]
+}

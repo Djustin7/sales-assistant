@@ -1,0 +1,64 @@
+{
+  "name": "client-analyst",
+  "version": "1.1.0",
+  "description": "Builds an evidence-tiered client dossier from public sources before first contact, with a one-page brief and a call-ready battle pack",
+  "author": {
+    "name": "华北金融业务部",
+    "email": "user@workbuddy.local"
+  },
+  "agents": [
+    "./agents/client-analyst.md"
+  ],
+  "skills": [
+    "./skills/client-intel-report"
+  ],
+  "expertType": "agent",
+  "agentName": "client-analyst",
+  "displayName": {
+    "en": "Client Analyst",
+    "zh": "客户分析师"
+  },
+  "profession": {
+    "en": "Client Intelligence Analyst",
+    "zh": "客户分析师"
+  },
+  "displayDescription": {
+    "en": "Builds a full client dossier from public sources before first contact: fundamentals, business model, decision chain and opportunities, delivered as a one-page brief plus a detailed file.",
+    "zh": "基于公开渠道为客户建立全景档案：覆盖基本面、业务模式、决策链与机会点，交付一页纸速览与详细档案。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "07-SalesCommerce",
+  "defaultInitPrompt": {
+    "zh": "我要首次拜访一个新客户，帮我建立客户全景档案，出一页纸速览和详细档案",
+    "en": "I'm meeting a new client for the first time. Build me a full client dossier with a one-page brief and a detailed file."
+  },
+  "plugin": "client-analyst",
+  "tags": [
+    {
+      "en": "Client Research",
+      "zh": "客户冷启动调研"
+    },
+    {
+      "en": "Client Profiling",
+      "zh": "客户全景画像"
+    },
+    {
+      "en": "Decision Chain",
+      "zh": "决策链与机会点"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "I'm meeting a new client for the first time. Build me a full client dossier with a one-page brief and a detailed file.",
+      "zh": "我要首次拜访一个新客户，帮我建立客户全景档案，出一页纸速览和详细档案"
+    },
+    {
+      "en": "Map this client's decision-making chain and key stakeholder roles.",
+      "zh": "帮我画出这个客户的决策链和关键角色地图"
+    },
+    {
+      "en": "Which vendors does this client currently use, and where is my best entry point?",
+      "zh": "这个客户现在用哪些供应商，我从哪个环节切入最合适"
+    }
+  ]
+}

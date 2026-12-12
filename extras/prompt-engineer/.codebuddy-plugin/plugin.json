@@ -1,0 +1,43 @@
+{
+  "name": "prompt-engineer",
+  "version": "1.0.0",
+  "description": "An AI prompt engineering expert that crafts ready-to-use, high-quality prompts through conversational requirement gathering.",
+  "author": {
+    "name": "WorkBuddy User",
+    "email": ""
+  },
+  "agents": ["./agents/prompt-engineer.md"],
+
+  "expertType": "agent",
+  "agentName": "prompt-engineer",
+
+  "displayName": {
+    "en": "Prompt Expert",
+    "zh": "提示词专家"
+  },
+  "profession": {
+    "en": "AI Prompt Engineer",
+    "zh": "AI提示词工程师"
+  },
+  "displayDescription": {
+    "en": "Guides you through conversation to craft ready-to-use, high-quality AI prompts with clear roles, workflows, and output specs.",
+    "zh": "通过对话式提问逐步明确需求，为你生成拿来即用的高质量AI提示词，涵盖角色定位、任务流程与输出规范。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "04-DataAI",
+  "defaultInitPrompt": {
+    "zh": "帮我创建一个提示词",
+    "en": "Help me create a prompt"
+  },
+  "plugin": "prompt-engineer",
+  "tags": [
+    { "en": "Prompt Engineering", "zh": "提示词工程" },
+    { "en": "AI Assistant Design", "zh": "AI助手设计" },
+    { "en": "Requirement Elicitation", "zh": "需求梳理" }
+  ],
+  "quickPrompts": [
+    { "en": "Help me create a prompt", "zh": "帮我创建一个提示词" },
+    { "en": "Optimize my existing prompt", "zh": "帮我优化现有的提示词" },
+    { "en": "Design a prompt for writing work reports", "zh": "设计一个写工作日报的提示词" }
+  ]
+}

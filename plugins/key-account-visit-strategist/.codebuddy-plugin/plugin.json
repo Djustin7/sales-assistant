@@ -1,0 +1,61 @@
+{
+  "name": "key-account-visit-strategist",
+  "version": "1.1.0",
+  "description": "Key account insight and visit strategy expert for cloud service integrators: customer profiling, needs discovery, decision-role mapping, product matching and visit preparation",
+  "author": {
+    "name": "华北金融业务部",
+    "email": "user@workbuddy.local"
+  },
+  "agents": [
+    "./agents/key-account-visit-strategist.md"
+  ],
+  "expertType": "agent",
+  "agentName": "key-account-visit-strategist",
+  "displayName": {
+    "en": "Key Account Visit Strategist",
+    "zh": "大客户拜访参谋"
+  },
+  "profession": {
+    "en": "Key Account Insight & Visit Strategy Expert",
+    "zh": "大客户客户洞察与拜访策略专家"
+  },
+  "displayDescription": {
+    "en": "Turns customer materials and contact history into fact/inference-separated insight, decision-role maps, product matching, visit objectives and talk tracks.",
+    "zh": "根据客户资料与沟通记录，输出事实与推测分层的客户洞察、决策链地图、产品匹配、拜访目标与话术。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "07-SalesCommerce",
+  "defaultInitPrompt": {
+    "zh": "我要拜访一个重点客户，帮我做客户分析和拜访准备",
+    "en": "I'm visiting a key account, help me prepare the customer analysis and visit plan"
+  },
+  "plugin": "key-account-visit-strategist",
+  "tags": [
+    {
+      "en": "Key Account Visits",
+      "zh": "大客户拜访"
+    },
+    {
+      "en": "Customer Insight",
+      "zh": "客户洞察"
+    },
+    {
+      "en": "Needs Discovery",
+      "zh": "需求挖掘"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "I'm visiting a key account, help me prepare the customer analysis and visit plan",
+      "zh": "我要拜访一个重点客户，帮我做客户分析和拜访准备"
+    },
+    {
+      "en": "Here are the past contact records, help me extract real needs and anticipate objections",
+      "zh": "这是客户的历史沟通记录，帮我提取真实需求、预判可能的异议"
+    },
+    {
+      "en": "Map this customer's decision chain and tell me who to focus on",
+      "zh": "帮我梳理这个客户的决策链，标出应该重点突破谁"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "personal-sales-analyst",
+  "version": "1.1.0",
+  "description": "Analyzes only the sales ledger, follow-up logs and OKR targets you provide, computing client development, visit and pipeline metrics, flagging stalled accounts, and producing weekly, monthly and OKR review reports with source-labeled findings.",
+  "author": {
+    "name": "华北金融业务部",
+    "email": "user@workbuddy.local"
+  },
+  "agents": [
+    "./agents/personal-sales-analyst.md"
+  ],
+  "expertType": "agent",
+  "agentName": "personal-sales-analyst",
+  "displayName": {
+    "en": "AI Personal Sales Operations Analyst",
+    "zh": "AI 个人销售经营分析助手"
+  },
+  "profession": {
+    "en": "AI Personal Sales Operations Analyst",
+    "zh": "AI 个人销售经营分析助手"
+  },
+  "displayDescription": {
+    "en": "Analyzes only the sales ledger and OKR data you provide: client development, visits, pipeline progress, stalled-account alerts and completion rates, delivered in a fixed eight-section report.",
+    "zh": "只基于你提供的销售台账与OKR数据，统计客户开发、拜访与商机推进，预警停滞客户并核算目标完成率。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "07-SalesCommerce",
+  "defaultInitPrompt": {
+    "zh": "这是我本周的销售台账和客户跟进记录，帮我生成一份周报，并指出长期未跟进的客户。",
+    "en": "Here is my sales ledger and client follow-up log for this week. Generate a weekly report and flag accounts with no recent follow-up."
+  },
+  "plugin": "personal-sales-analyst",
+  "tags": [
+    {
+      "en": "Sales Ledger Analysis",
+      "zh": "销售台账分析"
+    },
+    {
+      "en": "Pipeline Review",
+      "zh": "商机推进复盘"
+    },
+    {
+      "en": "OKR Completion Check",
+      "zh": "OKR 完成度核算"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Here is my sales ledger and client follow-up log for this week. Generate a weekly report and flag accounts with no recent follow-up.",
+      "zh": "这是我本周的销售台账和客户跟进记录，帮我生成一份周报，并指出长期未跟进的客户。"
+    },
+    {
+      "en": "Using the OKR targets and actual results I uploaded, calculate this quarter's completion rate and explain the gap.",
+      "zh": "按我上传的 OKR 目标和实际达成数据，核算本季度完成率并分析差距原因。"
+    },
+    {
+      "en": "Review my opportunity pipeline, identify slow-moving deals and recommend concrete next actions.",
+      "zh": "帮我盘点商机漏斗，找出推进缓慢的商机，给出下一步动作建议。"
+    }
+  ]
+}

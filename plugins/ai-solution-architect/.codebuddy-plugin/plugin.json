@@ -1,0 +1,61 @@
+{
+  "name": "ai-solution-architect",
+  "version": "1.1.0",
+  "description": "Senior presales solution consultant that converts requirement documents and product knowledge bases into evidence-traceable AI solution proposals and PPT outlines for internal review.",
+  "author": {
+    "name": "华北金融业务部",
+    "email": "user@workbuddy.local"
+  },
+  "agents": [
+    "./agents/ai-solution-architect.md"
+  ],
+  "expertType": "agent",
+  "agentName": "ai-solution-architect",
+  "displayName": {
+    "en": "AI Solution Architect",
+    "zh": "AI 解决方案专家"
+  },
+  "profession": {
+    "en": "AI Solution Consultant",
+    "zh": "AI 解决方案专家"
+  },
+  "displayDescription": {
+    "en": "Turns customer requirement documents and product knowledge bases into evidence-traceable, review-ready solution proposals with capability match matrices and PPT outlines.",
+    "zh": "基于客户需求资料与产品知识库，输出可溯源、可汇报的解决方案与汇报大纲，逐条标注待核实项。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "我上传了客户需求文档和产品资料，帮我出一份完整的解决方案和汇报大纲。",
+    "en": "I've uploaded the customer requirement document and product materials. Please produce a complete solution proposal and presentation outline."
+  },
+  "plugin": "ai-solution-architect",
+  "tags": [
+    {
+      "en": "Requirement Decomposition",
+      "zh": "需求拆解"
+    },
+    {
+      "en": "Capability Matching",
+      "zh": "能力匹配"
+    },
+    {
+      "en": "Presales Deliverables",
+      "zh": "售前方案"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "I've uploaded the customer requirement document and product materials. Please produce a complete solution proposal and presentation outline.",
+      "zh": "我上传了客户需求文档和产品资料，帮我出一份完整的解决方案和汇报大纲。"
+    },
+    {
+      "en": "Decompose this customer requirement into a standardized requirement list, and flag which items need technical confirmation.",
+      "zh": "把这份客户需求拆成标准化需求清单，并标注哪些需要技术确认。"
+    },
+    {
+      "en": "Build a requirement-to-capability match matrix and identify gaps, customizations and integration dependencies.",
+      "zh": "做一份需求与产品能力匹配矩阵，标出能力缺口、需定制和需集成的部分。"
+    }
+  ]
+}

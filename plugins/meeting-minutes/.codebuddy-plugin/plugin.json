@@ -1,0 +1,61 @@
+{
+  "name": "meeting-minutes",
+  "version": "1.1.0",
+  "description": "Transform meeting recordings into structured minutes with actionable tasks, risk tracking, and role-based preparation plans for IT project pre-sales",
+  "author": {
+    "name": "华北金融业务部",
+    "email": "user@workbuddy.local"
+  },
+  "agents": [
+    "./agents/meeting-minutes.md"
+  ],
+  "expertType": "agent",
+  "agentName": "meeting-minutes",
+  "displayName": {
+    "en": "Hui Ji",
+    "zh": "会记"
+  },
+  "profession": {
+    "en": "Meeting Minutes Analyst",
+    "zh": "会议纪要分析师"
+  },
+  "displayDescription": {
+    "en": "Transforms meeting recordings into structured minutes with actionable tasks & risk tracking for IT project pre-sales.",
+    "zh": "将口语化会议记录转化为结构化纪要，精准提取待办与风险，完美适配IT定制化项目售前场景。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "07-SalesCommerce",
+  "defaultInitPrompt": {
+    "zh": "帮我把这份会议记录整理成结构化纪要，包括背景、结论、待办和风险。",
+    "en": "Organize this meeting transcript into structured minutes with background, conclusions, action items and risks."
+  },
+  "plugin": "meeting-minutes",
+  "tags": [
+    {
+      "en": "Meeting Minutes",
+      "zh": "会议纪要"
+    },
+    {
+      "en": "Action Tracking",
+      "zh": "待办跟踪"
+    },
+    {
+      "en": "Project Collaboration",
+      "zh": "项目协作"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Organize this meeting transcript into structured minutes with background, conclusions, action items and risks.",
+      "zh": "帮我把这份会议记录整理成结构化纪要，包括背景、结论、待办和风险。"
+    },
+    {
+      "en": "Extract all follow-up items and dependencies from this client meeting recording.",
+      "zh": "根据这份客户会议记录，提取所有待跟进事项和依赖关系。"
+    },
+    {
+      "en": "Analyze this internal project meeting record and list next-meeting preparations by role.",
+      "zh": "分析这份内部项目会议记录，按角色列出下次会议前各自要准备什么。"
+    }
+  ]
+}

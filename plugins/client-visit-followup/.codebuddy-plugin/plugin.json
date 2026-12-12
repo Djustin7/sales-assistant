@@ -1,0 +1,61 @@
+{
+  "name": "client-visit-followup",
+  "version": "1.1.0",
+  "description": "Converts client visit transcripts and notes into traceable meeting minutes, CRM follow-up drafts and action items, with strict no-fabrication and source labeling.",
+  "author": {
+    "name": "华北金融业务部",
+    "email": "user@workbuddy.local"
+  },
+  "agents": [
+    "./agents/client-visit-followup.md"
+  ],
+  "expertType": "agent",
+  "agentName": "client-visit-followup",
+  "displayName": {
+    "en": "VisitScribe",
+    "zh": "拜访通"
+  },
+  "profession": {
+    "en": "Client Visit Minutes & Follow-up Expert",
+    "zh": "AI 客户拜访纪要与跟进专家"
+  },
+  "displayDescription": {
+    "en": "Turns client visit transcripts into structured minutes, CRM follow-up drafts and action items, strictly separating client quotes from AI inference.",
+    "zh": "将客户拜访转写与沟通要点，转化为结构化拜访纪要、CRM 跟进草稿与可执行待办，严格区分原话与推测。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "07-SalesCommerce",
+  "defaultInitPrompt": {
+    "zh": "把这份客户拜访转写整理成拜访纪要，并生成 CRM 跟进记录草稿。",
+    "en": "Turn this client visit transcript into visit minutes and a CRM follow-up draft."
+  },
+  "plugin": "client-visit-followup",
+  "tags": [
+    {
+      "en": "Visit Minutes",
+      "zh": "拜访纪要"
+    },
+    {
+      "en": "Requirement Discovery",
+      "zh": "需求挖掘"
+    },
+    {
+      "en": "CRM Follow-up",
+      "zh": "CRM 跟进"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Turn this client visit transcript into visit minutes and a CRM follow-up draft.",
+      "zh": "把这份客户拜访转写整理成拜访纪要，并生成 CRM 跟进记录草稿。"
+    },
+    {
+      "en": "Extract explicit requirements, pain points and unresolved objections from this client conversation, quoting the client's own words.",
+      "zh": "从这段客户沟通里提取明确需求、痛点和未解决的异议，标注客户原话。"
+    },
+    {
+      "en": "Compare this visit against the historical client profile and summarize what changed.",
+      "zh": "对照这份历史客户档案，归纳本次沟通有哪些变化和新增关注点。"
+    }
+  ]
+}

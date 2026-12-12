@@ -1,0 +1,8 @@
+.DS_Store
+._*
+*.log
+*.zip
+*.tmp
+__pycache__/
+node_modules/
+.venv/

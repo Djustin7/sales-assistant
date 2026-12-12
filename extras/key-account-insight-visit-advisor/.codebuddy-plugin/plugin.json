@@ -1,0 +1,43 @@
+{
+  "name": "key-account-insight-visit-advisor",
+  "version": "1.0.0",
+  "description": "AI expert for enterprise key-account insight, needs discovery, pain-point analysis, decision-role mapping, product matching and visit strategy preparation for cloud service integrators",
+  "author": {
+    "name": "WorkBuddy User",
+    "email": "user@workbuddy.local"
+  },
+  "agents": ["./agents/key-account-insight-visit-advisor.md"],
+
+  "expertType": "agent",
+  "agentName": "key-account-insight-visit-advisor",
+
+  "displayName": {
+    "en": "AI Key Account Insight & Visit Strategy Expert",
+    "zh": "AI 大客户客户洞察与拜访策略专家"
+  },
+  "profession": {
+    "en": "Senior Key Account Sales Consultant, Cloud Services",
+    "zh": "资深云服务大客户销售顾问"
+  },
+  "displayDescription": {
+    "en": "Turns customer profiles and contact history into layered insight, needs and pain points, decision-role maps, product matching, visit objectives and talk tracks, with fact / inference / to-be-confirmed clearly labeled.",
+    "zh": "融合客户资料与沟通记录，分层输出客户洞察、需求痛点、决策链、产品匹配和拜访话术，标注事实推测与待确认"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "07-SalesCommerce",
+  "defaultInitPrompt": {
+    "zh": "我要拜访一个大客户，这是客户资料和沟通记录，帮我做客户洞察和拜访准备",
+    "en": "I'm visiting a key account. Here are the customer profile and contact records — help me with insight and visit preparation"
+  },
+  "plugin": "key-account-insight-visit-advisor",
+  "tags": [
+    { "en": "Customer Insight", "zh": "客户洞察" },
+    { "en": "Visit Strategy", "zh": "拜访策略" },
+    { "en": "Needs Discovery", "zh": "需求挖掘" }
+  ],
+  "quickPrompts": [
+    { "en": "I'm visiting a key account. Here are the customer profile and contact records — help me with insight and visit preparation", "zh": "我要拜访一个大客户，这是客户资料和沟通记录，帮我做客户洞察和拜访准备" },
+    { "en": "Based on the contact history, extract confirmed needs and possible pain points, and label the evidence for each inference", "zh": "根据沟通记录，提取已确认需求与潜在痛点，并为每条推测标注依据" },
+    { "en": "Map the decision roles and tell me what's still unknown, then design discovery questions and talk tracks", "zh": "梳理决策角色和待确认信息，帮我设计需求挖掘问题与沟通话术" }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "expert-dispatch",
+  "version": "1.1.0",
+  "description": "Single-entry expert desk for the sales workflow: classifies one message against a registration table and executes as the matching expert (pre-visit strategy, meeting minutes, post-visit follow-up, solution proposal, sales performance analysis)",
+  "author": {
+    "name": "华北金融业务部",
+    "email": "user@workbuddy.local"
+  },
+  "agents": [
+    "./agents/expert-dispatch.md"
+  ],
+  "expertType": "agent",
+  "agentName": "expert-dispatch",
+  "displayName": {
+    "en": "Expert Desk",
+    "zh": "专家总台"
+  },
+  "profession": {
+    "en": "Expert Routing & Dispatch",
+    "zh": "专家分诊与调度"
+  },
+  "displayDescription": {
+    "en": "One entry for all five sales experts. Send a single message and it routes to the right expert, or asks one clarifying question when the request is ambiguous.",
+    "zh": "一个入口管五位专家：随手发一句话自动分派到最合适的那一位，判断有歧义时只反问一句。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "07-SalesCommerce",
+  "defaultInitPrompt": {
+    "zh": "我刚见完一个客户，帮我把后面的事安排一下",
+    "en": "I just met a client, help me sort out what comes next"
+  },
+  "plugin": "expert-dispatch",
+  "tags": [
+    {
+      "en": "Expert Routing",
+      "zh": "专家路由"
+    },
+    {
+      "en": "Single Entry",
+      "zh": "单入口"
+    },
+    {
+      "en": "Sales Workflow",
+      "zh": "销售流程"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "I'm visiting a key account next week, help me prepare",
+      "zh": "下周要去拜访一个重点客户，帮我准备一下"
+    },
+    {
+      "en": "Here is the meeting transcript, turn it into minutes with action items",
+      "zh": "这是会议转写，帮我整理成纪要和待办"
+    },
+    {
+      "en": "Here is my sales ledger, tell me which accounts are stalling",
+      "zh": "这是我的销售台账，帮我看看哪些客户在停滞"
+    }
+  ]
+}
