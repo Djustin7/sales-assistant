@@ -1,6 +1,6 @@
 {
   "name": "client-analyst",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Builds an evidence-tiered client dossier from public sources before first contact, with a one-page brief and a call-ready battle pack",
   "author": {
     "name": "华北金融业务部",

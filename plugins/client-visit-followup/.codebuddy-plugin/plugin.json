@@ -1,6 +1,6 @@
 {
   "name": "client-visit-followup",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Converts client visit transcripts and notes into traceable meeting minutes, CRM follow-up drafts and action items, with strict no-fabrication and source labeling.",
   "author": {
     "name": "华北金融业务部",

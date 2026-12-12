@@ -1,6 +1,6 @@
 {
   "name": "expert-dispatch",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Single-entry expert desk for the sales workflow: classifies one message against a registration table and executes as the matching expert (pre-visit strategy, meeting minutes, post-visit follow-up, solution proposal, sales performance analysis)",
   "author": {
     "name": "华北金融业务部",

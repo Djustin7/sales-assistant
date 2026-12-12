@@ -6,43 +6,43 @@
       "name": "expert-dispatch",
       "source": "./plugins/expert-dispatch",
       "description": "Single-entry expert desk for the sales workflow: classifies one message against a registration table and executes as the matching expert (pre-visit strategy, meeting minutes, post-visit follow-up, solution proposal, sales performance analysis)",
-      "version": "1.1.0"
+      "version": "1.2.0"
     },
     {
       "name": "client-analyst",
       "source": "./plugins/client-analyst",
       "description": "Builds an evidence-tiered client dossier from public sources before first contact, with a one-page brief and a call-ready battle pack",
-      "version": "1.1.0"
+      "version": "1.2.0"
     },
     {
       "name": "key-account-visit-strategist",
       "source": "./plugins/key-account-visit-strategist",
       "description": "Key account insight and visit strategy expert for cloud service integrators: customer profiling, needs discovery, decision-role mapping, product matching and visit preparation",
-      "version": "1.1.0"
+      "version": "1.2.0"
     },
     {
       "name": "meeting-minutes",
       "source": "./plugins/meeting-minutes",
       "description": "Transform meeting recordings into structured minutes with actionable tasks, risk tracking, and role-based preparation plans for IT project pre-sales",
-      "version": "1.1.0"
+      "version": "1.2.0"
     },
     {
       "name": "client-visit-followup",
       "source": "./plugins/client-visit-followup",
       "description": "Converts client visit transcripts and notes into traceable meeting minutes, CRM follow-up drafts and action items, with strict no-fabrication and source labeling",
-      "version": "1.1.0"
+      "version": "1.2.0"
     },
     {
       "name": "ai-solution-architect",
       "source": "./plugins/ai-solution-architect",
       "description": "Senior presales solution consultant that converts requirement documents and product knowledge bases into evidence-traceable AI solution proposals and PPT outlines for internal review",
-      "version": "1.1.0"
+      "version": "1.2.0"
     },
     {
       "name": "personal-sales-analyst",
       "source": "./plugins/personal-sales-analyst",
       "description": "Analyzes only the sales ledger, follow-up logs and OKR targets you provide, computing client development, visit and pipeline metrics, flagging stalled accounts, and producing weekly, monthly and OKR review reports",
-      "version": "1.1.0"
+      "version": "1.2.0"
     }
   ]
 }
