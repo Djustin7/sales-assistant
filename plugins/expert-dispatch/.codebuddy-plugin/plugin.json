@@ -20,8 +20,8 @@
     "zh": "专家分诊与调度"
   },
   "displayDescription": {
-    "en": "One entry for all five sales experts. Send a single message and it routes to the right expert, or asks one clarifying question when the request is ambiguous.",
-    "zh": "一个入口管五位专家：随手发一句话自动分派到最合适的那一位，判断有歧义时只反问一句。"
+    "en": "One entry for all six sales experts. Send a single message and it routes to the right expert, or asks one clarifying question when the request is ambiguous.",
+    "zh": "一个入口管六位专家：随手发一句话自动分派到最合适的那一位，判断有歧义时只反问一句。"
   },
   "avatar": "avatars/expert.png",
   "categoryId": "07-SalesCommerce",
